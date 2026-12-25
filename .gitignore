@@ -1,0 +1,9 @@
+*.class
+*.jar
+.env
+.classpath
+.project
+.settings/
+bin/
+.idea/
+.DS_Store
