@@ -1,0 +1,22 @@
+-- Removes everything, so the scripts can be run again.
+DROP VIEW players_of_cs_rangers;
+DROP VIEW players_details;
+DROP TABLE volunteer_match_info;
+DROP TABLE referee_match_info;
+DROP TABLE commentator_match_info;
+DROP TABLE team_match_info;
+DROP TABLE player_match_info;
+DROP TABLE commentary_language;
+DROP TABLE player_position;
+DROP TABLE volunteer_phone_number;
+DROP TABLE referee_phone_number;
+DROP TABLE commentator_phone_number;
+DROP TABLE team_phone_number;
+DROP TABLE player_phone_number;
+DROP TABLE volunteer_info;
+DROP TABLE referee_info;
+DROP TABLE commentator_info;
+DROP TABLE player_info;
+DROP TABLE team_info;
+DROP TABLE match_info;
+DROP TABLE address;
